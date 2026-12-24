@@ -1,0 +1,1 @@
+Builds a journald error digest for invoice PDFs from git diff on stdin, atomically replaces the target file, and prints a unified diff.

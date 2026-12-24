@@ -1,0 +1,8 @@
+# local ignores - sara-a-perez
+tmp/
+*.bak
+*.swo
+.cache/
+.direnv/
+*.log
+.DS_Store
